@@ -70,12 +70,10 @@ export async function POST(request: Request) {
             replyTo: email,
             subject: `New portfolio message from ${name}`,
             text: `
-Name: ${name}
-Email: ${email}
-
-Message:
-${message}
-            `,
+                Name: ${name}
+                Email: ${email}
+                Message: ${message}
+                            `,
         });
 
         if (error) {

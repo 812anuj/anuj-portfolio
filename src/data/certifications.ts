@@ -3,11 +3,11 @@ import type { Certification } from "@/types/portfolio";
 export const certifications: Certification[] = [
     {
         id: 1,
-        name: "Your Certification Name",
-        issuer: "Issuing Organization",
-        issuedDate: "Month Year",
-        credentialUrl: "https://example.com",
-        credentialId:"29936292",
+        name: "Introduction to LangChain - Python",
+        issuer: "LangChain",
+        issuedDate: "Dec 2026",
+        credentialUrl: "https://academy.langchain.com/certificates/n4dpw41ney",
+        credentialId:" n4dpw41ney",
     },{
         id: 2,
         name: "Introduction to Generative AI ",
